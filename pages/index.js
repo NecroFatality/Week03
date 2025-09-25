@@ -29,10 +29,10 @@ export default function Home() {
         {/* Paragraph introducing the site */}
         <p>Just a student trying to be better for his family's sake.</p>
 
-        {/* Paragraph with a link to the Next.js tutorial */}
+        {/* Paragraph with a link to cute cats */}
         <p>
-          (This is a sample website - you’ll be building a site like this on{' '}
-          <a href="https://nextjs.org/learn">our Next.js tutorial</a>.)
+          (I'm still learning so here's some cats to make you smile{' '}
+          <a href="https://www.google.com/search?newwindow=1&sca_esv=2478831d59ed7024&udm=2&sxsrf=AE3TifPmfZZUiAc9G1n3DJTDaYwl5kNIVw:1758767741200&q=cute+cats&spell=1&sa=X&ved=2ahUKEwj6stOz8PKPAxX8CTQIHT-WJPsQBSgAegQIChAB&biw=1470&bih=797&dpr=2">Cheers!</a>.)
         </p>
       </section>
     </Layout>

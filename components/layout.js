@@ -5,7 +5,7 @@ import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
  
 const name = 'Jorge S.';
-export const siteTitle = 'Next.js Sample Website';
+export const siteTitle = 'My first custom next.js site';
  
 export default function Layout({ children, home }) {
   return (
